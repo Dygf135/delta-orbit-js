@@ -1,14 +1,14 @@
 // Gameplay & level preset constants (preserve exported names)
 export const GAME_CONFIG = {
-  arenaRadius: 295,
-  playerSpeed: 4.2,
+  arenaRadius: 310,
+  playerSpeed: 4.35,
   tickMs: 16,
 };
 
 export const LEVELS = [
-  { id: 1, name: 'Orbit Alpha', orbs: 5, orbSpeed: 1.88, spawnRate: 1.0 },
-  { id: 2, name: 'Solar Drift', orbs: 9, orbSpeed: 2.48, spawnRate: 1.25 },
-  { id: 3, name: 'Pulse Core', orbs: 13, orbSpeed: 3.18, spawnRate: 1.5 },
+  { id: 1, name: 'Orbit Alpha', orbs: 5, orbSpeed: 1.95, spawnRate: 1.05 },
+  { id: 2, name: 'Solar Drift', orbs: 9, orbSpeed: 2.55, spawnRate: 1.3 },
+  { id: 3, name: 'Pulse Core', orbs: 13, orbSpeed: 3.25, spawnRate: 1.55 },
 ];
 
 // init check

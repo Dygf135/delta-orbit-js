@@ -2,7 +2,7 @@
 export const GAME_CONFIG = {
   arenaRadius: 340,
   playerSpeed: 4.8,
-  tickMs: 16,
+  tickMs: 18,
 };
 
 export const LEVELS = [
